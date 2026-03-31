@@ -40,11 +40,11 @@ CREATE TABLE loja (
 
 ## 🔧 Configuração do Ambiente
 
-1.  Instale as dependências de backend:
+1. Instale as dependências de backend (requirements.txt):
     ```bash
-    pip install mysql-connector-python python-dotenv
+    pip install -r requirements.txt
     ```
-2.  Configure sua chave de acesso no arquivo `.env`:
+2. Configure sua chave de acesso no arquivo `.env`:
     ```env
     DB_PASSWORD=sua_senha_segura
     ```
