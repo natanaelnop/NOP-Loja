@@ -1,0 +1,27 @@
+# Ambientes Virtuais
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Configurações da IDE
+.idea/
+.vscode/
+
+# Arquivos de Configuração e Segredos (MUITO IMPORTANTE)
+.env
+config.ini
+*.log
+
+# Banco de dados local (se houver arquivos de dump)
+*.sql
+
+*.txt
+*.TXT
+*.cfg
+
+Scripts/
+Lib/
